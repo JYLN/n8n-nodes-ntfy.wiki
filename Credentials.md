@@ -2,7 +2,7 @@ Credentials are not required for the operation of this node. However, premium fe
 
 This page contains step-by-step instructions on creating an access (bearer) token within ntfy, then adding this token within n8n to use within the credential field of the node.
 
-**NOTE:** If you are using the default ntfy.sh server or another server without premium features and do not plan on using servers that require credentials at any point, I suggest to not create a credential. For example, I have been using ntfy.sh and my self-hosted server for testing. In my production n8n, I can no longer test ntfy.sh without creating a token due to using a credential for my self-hosted server, as I require credentials for all topics on my self-hosted server. See [issue #1](../../issues/1).
+**NOTE:** If you are using the default ntfy.sh server or another server without premium features and do not plan on using servers that require credentials at any point, I suggest to not create a credential, as once an n8n credential exists, there is no clearing or defaulting the credential dropdown within individual node. One workaround (and likely the easiest workaround) is to create a blank credential by following [[Step 4|#step-4-create-the-n8n-credential]] of this wiki page, but instead of pasting a ntfy access token, simply enter a `space` and then save the credential. See [issue #1](../../issues/1) for updates regarding this inconvenience.
 
 ## Step 1: Login to ntfy server
 
