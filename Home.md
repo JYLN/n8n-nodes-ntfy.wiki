@@ -22,3 +22,5 @@ This node utilizes all basic features of the ntfy API with some added QoL benefi
   - Allows posting notifications to another ntfy server (like a self-hosted server).
 - Select from a list of available emoji tags
   - Utilizes built-in n8n resource locating methods to search through the list of available emoji tags from ntfy. View the full list of available emojis on the [ntfy docs](https://docs.ntfy.sh/emojis/).
+
+To learn more about these features, visit the [[Usage]] page of the wiki.
