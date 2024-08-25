@@ -1,3 +1,5 @@
+This node is constructed with main fields and two different sets of fields to utilize: generic fields, and JSON and n8n binary fields.
+
 ## Main Fields
 
 ### Credentials
@@ -16,7 +18,15 @@ To use a custom server url, check the "Use Custom Server" and enter a valid ntfy
 
 [[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/mainfield_topic.png|alt=Screenshot of n8n topic field]]
 
-This is the only required field within the node, as the API requires a specific topic to post the notification. 
+This is the only required field within the node, as the API requires a specific topic to post the notification.
+
+### Construct Notification
+
+[[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/mainfield_constructnotification.png|alt=Screenshot of n8n construct notification field]]
+
+This field selects whether generic fields are used or JSON and binary fields.
+
+## Generic Fields 
 
 ### Title
 
@@ -44,11 +54,11 @@ To view the full list of available emojis through the ntfy API, view the [ntfy d
 
 A message is not required, however, the field will be populated with "triggered" by default if no message is provided.
 
-## Additional Options
+### Additional Options
 
 The additional options section of the node consists of additional fields to provide to your ntfy notification.
 
-### Action Buttons
+#### Action Buttons
 
 Action buttons allow you to react to notifications directly by providing buttons to tap on the notification. There are 3 actions supported within the ntfy API:
 
@@ -58,30 +68,44 @@ Action buttons allow you to react to notifications directly by providing buttons
 
 Within the node, only `view` and `http` are supported. To learn more about using action buttons, view the [ntfy docs](https://docs.ntfy.sh/publish/#action-buttons).
 
-#### View
+##### View
 
 [[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/additionaloptions_actionbutton_view.png|alt=Screenshot of n8n action button view field]]
 
-#### HTTP
+##### HTTP
 
 [[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/additionaloptions_actionbutton_http.png|alt=Screenshot of n8n action button http field]]
 
 When sending headers and/or a body with the HTTP request, the field(s) requires a properly formatted JSON object. In further updates of the node, this may change to allowing a JSON object, or a series of keypairs.
 
-### Attachment
+#### Attachment
 
 [[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/additionaloptions_attachment.png|alt=Screenshot of n8n attachment field]]
 
 This allows sending images or other files as attachments to a ntfy notification. In the above screenshot, there are 2 fields: one for changing the filename of the attachment, and one for the URL of the attachment. Currently, this n8n node only supports attaching images/files through a URL and does not support binary data coming from another node. Attaching a file as binary data through this node is planned for a future update, however, you may use the n8n core [HTTP Request](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/) node to attach a file as binary data. An example of this workflow/HTTP node will be provided on this wiki at a later time.
 
-### Click Action
+#### Click Action
 
 [[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/additionaloptions_clickaction.png|alt=Screenshot of n8n click action field]]
 
 This defines a URL which will open when the notification is tapped. To view more information on the click action and/or valid URLs, visit the [ntfy docs](https://docs.ntfy.sh/publish/#click-action).
 
-### Scheduled Delivery
+#### Scheduled Delivery
 
 [[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/additionaloptions_scheduledelivery.png|alt=Screenshot of n8n scheduled delivery field]]
 
 This allows you to delay the sending of the notification to the ntfy server. To view more information on proper values for this field, visit the [ntfy docs](https://docs.ntfy.sh/publish/#scheduled-delivery).
+
+## JSON and Binary Fields
+
+### JSON
+
+[[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/field_json.png|alt=Screenshot of n8n json field]]
+
+This field takes JSON data and converts the data into headers on the backend for the request to ntfy servers. To learn more about the headers available to use and how to use them, visit the [ntfy docs](https://docs.ntfy.sh/publish/#list-of-all-parameters)
+
+### File Attachment
+
+[[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/field_fileattachment.png|alt=Screenshot of n8n file attachment field]]
+
+This field takes a string value, representing any n8n binary data coming into the ntfy node. For example, say you convert a base64 string into an image using the n8n [Convert to File](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.converttofile/) node, and in that node, you set the `Put Output File in Field` option within that node as "data". You would then set this field to "data" to utilize the n8n binary data to attach it as a file attachment within the notification. For text based files, you may need to set the `Filename` header in the JSON file so that ntfy understands the binary data it's receiving. 
