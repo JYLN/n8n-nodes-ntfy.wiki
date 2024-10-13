@@ -90,6 +90,12 @@ This allows sending images or other files as attachments to a ntfy notification.
 
 This defines a URL which will open when the notification is tapped. To view more information on the click action and/or valid URLs, visit the [ntfy docs](https://docs.ntfy.sh/publish/#click-action).
 
+#### Icon
+
+[[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/additionaloptions_icon.png|alt=Screenshot of n8n icon field]]
+
+This defines a URL to a JPEG/PNG image to use for the icon of the notification. Currently, ntfy only supports this option on Android devices. Refer to the [ntfy docs](https://docs.ntfy.sh/publish/#icons) to learn more.
+
 #### Scheduled Delivery
 
 [[https://github.com/JYLN/n8n-nodes-ntfy/blob/main/.docs/additionaloptions_scheduledelivery.png|alt=Screenshot of n8n scheduled delivery field]]
