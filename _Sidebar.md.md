@@ -1,4 +1,4 @@
-### n8n ntfy node wiki
+#### n8n ntfy node wiki
 
 - [Home](https://github.com/JYLN/n8n-nodes-ntfy/wiki)
   - [Welcome!](https://github.com/JYLN/n8n-nodes-ntfy/wiki#welcome-to-the-n8n-nodes-ntfy-wiki)
