@@ -24,3 +24,7 @@ This node utilizes all basic features of the ntfy API with some added QoL benefi
   - Utilizes built-in n8n resource locating methods to search through the list of available emoji tags from ntfy. View the full list of available emojis on the [ntfy docs](https://docs.ntfy.sh/emojis/).
 
 To learn more about these features, visit the [[Usage]] page of the wiki.
+
+## 🤝 Contributions
+
+Contributions are welcome! If you notice an issue/bug or have a suggestion of a feature for the ntfy node, [open an issue](https://github.com/JYLN/n8n-nodes-ntfy/issues/new/choose).
