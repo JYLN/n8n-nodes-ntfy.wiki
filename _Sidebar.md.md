@@ -24,6 +24,7 @@
       - [Attachment](https://github.com/JYLN/n8n-nodes-ntfy/wiki/Usage#attachment)
       - [Click Action](https://github.com/JYLN/n8n-nodes-ntfy/wiki/Usage#click-action)
       - [Icon](https://github.com/JYLN/n8n-nodes-ntfy/wiki/Usage#icon)
+      - [Markdown](https://github.com/JYLN/n8n-nodes-ntfy/wiki/Usage#markdown)
       - [Scheduled Delivery](https://github.com/JYLN/n8n-nodes-ntfy/wiki/Usage#scheduled-delivery)
   - [JSON and Binary Fields](https://github.com/JYLN/n8n-nodes-ntfy/wiki/Usage#json-and-binary-fields)
     - [JSON](https://github.com/JYLN/n8n-nodes-ntfy/wiki/Usage#json)
